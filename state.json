@@ -58,7 +58,7 @@
   "1123400960": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.02",
+   "due": "",
    "id": "1123400960",
    "library": "[덕이] 덕이종합자료실",
    "reserve_max": 2,
@@ -124,7 +124,7 @@
   "1124567520": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.03",
+   "due": "",
    "id": "1124567520",
    "library": "[가좌] <가좌>종합자료실",
    "reserve_max": 2,
@@ -135,7 +135,7 @@
   "1124654088": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.22",
    "id": "1124654088",
    "library": "[마두] 마두종합자료실2(2층)",
    "reserve_max": 2,
@@ -146,7 +146,7 @@
   "1124676879": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.02",
+   "due": "",
    "id": "1124676879",
    "library": "[행신] 행신종합자료실",
    "reserve_max": 2,
