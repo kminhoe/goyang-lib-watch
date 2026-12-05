@@ -123,12 +123,12 @@
   },
   "1124567520": {
    "available": false,
-   "can_reserve": false,
+   "can_reserve": true,
    "due": "",
    "id": "1124567520",
    "library": "[가좌] <가좌>종합자료실",
    "reserve_max": 2,
-   "reserved": 2,
+   "reserved": 1,
    "status": "대출불가 (대출중)",
    "title": "한국사 이상현상 연구원 : 최인서 소설"
   },
