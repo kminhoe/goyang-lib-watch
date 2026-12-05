@@ -25,7 +25,7 @@
   "1123249047": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.03",
+   "due": "",
    "id": "1123249047",
    "library": "[식사] 식사종합자료실",
    "reserve_max": 2,
@@ -139,7 +139,7 @@
    "id": "1124654088",
    "library": "[마두] 마두종합자료실2(2층)",
    "reserve_max": 2,
-   "reserved": 1,
+   "reserved": 2,
    "status": "대출불가 (대출중)",
    "title": "한국사 이상현상 연구원 : 최인서 소설"
   },
