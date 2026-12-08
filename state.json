@@ -80,7 +80,7 @@
   "1123707197": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.29",
    "id": "1123707197",
    "library": "[일산] 종합자료실1(2층)",
    "reserve_max": 2,
@@ -201,7 +201,7 @@
   "1125381017": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.22",
    "id": "1125381017",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
@@ -212,7 +212,7 @@
   "1125381077": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.22",
    "id": "1125381077",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
@@ -223,7 +223,7 @@
   "1125381141": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.08",
+   "due": "",
    "id": "1125381141",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
