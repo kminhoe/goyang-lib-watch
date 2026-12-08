@@ -69,7 +69,7 @@
   "1123549993": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.11",
+   "due": "",
    "id": "1123549993",
    "library": "[한뫼] 한뫼종합자료실",
    "reserve_max": 2,
@@ -146,7 +146,7 @@
   "1124676879": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.22",
    "id": "1124676879",
    "library": "[행신] 행신종합자료실",
    "reserve_max": 2,
@@ -179,7 +179,7 @@
   "1125024648": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.08",
+   "due": "",
    "id": "1125024648",
    "library": "[관산] 관산작은자료실",
    "reserve_max": 2,
@@ -201,7 +201,7 @@
   "1125381017": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.22",
+   "due": "2026.12.29",
    "id": "1125381017",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
@@ -212,7 +212,7 @@
   "1125381077": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.22",
+   "due": "2026.12.29",
    "id": "1125381077",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
