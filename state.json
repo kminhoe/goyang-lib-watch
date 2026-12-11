@@ -179,7 +179,7 @@
   "1125024648": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.04",
    "id": "1125024648",
    "library": "[관산] 관산작은자료실",
    "reserve_max": 2,
@@ -234,7 +234,7 @@
   "1125381200": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.02",
    "id": "1125381200",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
