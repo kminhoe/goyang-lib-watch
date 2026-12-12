@@ -25,7 +25,7 @@
   "1123249047": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.02",
    "id": "1123249047",
    "library": "[식사] 식사종합자료실",
    "reserve_max": 2,
@@ -58,7 +58,7 @@
   "1123400960": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2026.12.26",
    "id": "1123400960",
    "library": "[덕이] 덕이종합자료실",
    "reserve_max": 2,
@@ -91,7 +91,7 @@
   "1124021188": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.12",
+   "due": "",
    "id": "1124021188",
    "library": "[풍동] 풍동종합자료실1(3층)",
    "reserve_max": 2,
@@ -223,7 +223,7 @@
   "1125381141": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.02",
    "id": "1125381141",
    "library": "[삼송] 삼송종합자료실",
    "reserve_max": 2,
