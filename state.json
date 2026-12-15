@@ -3,7 +3,7 @@
   "1123095547": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.05",
    "id": "1123095547",
    "library": "[아람누리] 아람종합자료실",
    "reserve_max": 2,
@@ -14,7 +14,7 @@
   "1123145789": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.04",
+   "due": "",
    "id": "1123145789",
    "library": "[신원] 신원종합자료실",
    "reserve_max": 2,
@@ -69,7 +69,7 @@
   "1123549993": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.05",
    "id": "1123549993",
    "library": "[한뫼] 한뫼종합자료실",
    "reserve_max": 2,
@@ -102,7 +102,7 @@
   "1124067590": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.05",
    "id": "1124067590",
    "library": "[화정] 화정종합자료실1",
    "reserve_max": 2,
@@ -135,7 +135,7 @@
   "1124654088": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.22",
+   "due": "",
    "id": "1124654088",
    "library": "[마두] 마두종합자료실2(2층)",
    "reserve_max": 2,
@@ -245,7 +245,7 @@
   "1125388722": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.15",
+   "due": "",
    "id": "1125388722",
    "library": "[화전] 화전작은자료실",
    "reserve_max": 2,
