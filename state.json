@@ -36,7 +36,7 @@
   "1123310145": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.06",
    "id": "1123310145",
    "library": "[대화] 종합자료실",
    "reserve_max": 2,
@@ -135,7 +135,7 @@
   "1124654088": {
    "available": false,
    "can_reserve": false,
-   "due": "",
+   "due": "2027.01.06",
    "id": "1124654088",
    "library": "[마두] 마두종합자료실2(2층)",
    "reserve_max": 2,
