@@ -267,7 +267,7 @@
   "1125775832": {
    "available": false,
    "can_reserve": false,
-   "due": "2027.01.06",
+   "due": "",
    "id": "1125775832",
    "library": "[높빛] 종합자료실1(2층)",
    "reserve_max": 2,
@@ -278,7 +278,7 @@
   "1125775837": {
    "available": false,
    "can_reserve": false,
-   "due": "2027.01.06",
+   "due": "",
    "id": "1125775837",
    "library": "[높빛] 종합자료실1(2층)",
    "reserve_max": 2,
