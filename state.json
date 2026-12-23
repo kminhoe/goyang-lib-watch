@@ -14,7 +14,7 @@
   "1123145789": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.31",
+   "due": "",
    "id": "1123145789",
    "library": "[신원] 신원종합자료실",
    "reserve_max": 2,
@@ -168,7 +168,7 @@
   "1124753662": {
    "available": false,
    "can_reserve": false,
-   "due": "2026.12.19",
+   "due": "",
    "id": "1124753662",
    "library": "[별꿈] 자료실",
    "reserve_max": 2,
