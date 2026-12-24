@@ -167,12 +167,12 @@
   },
   "1124753662": {
    "available": false,
-   "can_reserve": true,
+   "can_reserve": false,
    "due": "2027.01.14",
    "id": "1124753662",
    "library": "[별꿈] 자료실",
    "reserve_max": 2,
-   "reserved": 1,
+   "reserved": 2,
    "status": "대출불가 (대출중)",
    "title": "한국사 이상현상 연구원 : 최인서 소설"
   },
