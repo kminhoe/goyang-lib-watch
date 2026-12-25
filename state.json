@@ -277,12 +277,12 @@
   },
   "1125775837": {
    "available": false,
-   "can_reserve": false,
+   "can_reserve": true,
    "due": "",
    "id": "1125775837",
    "library": "[높빛] 종합자료실1(2층)",
    "reserve_max": 2,
-   "reserved": 2,
+   "reserved": 1,
    "status": "대출불가 (대출중)",
    "title": "[큰글자] 한국사 이상현상 연구원 : 최인서 소설. 1"
   }
