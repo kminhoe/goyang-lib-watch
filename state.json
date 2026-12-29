@@ -58,7 +58,7 @@
   "1123400960": {
    "available": false,
    "can_reserve": false,
-   "due": "2027.01.02",
+   "due": "",
    "id": "1123400960",
    "library": "[덕이] 덕이종합자료실",
    "reserve_max": 2,
@@ -145,12 +145,12 @@
   },
   "1124676879": {
    "available": false,
-   "can_reserve": false,
-   "due": "2026.12.29",
+   "can_reserve": true,
+   "due": "2027.01.19",
    "id": "1124676879",
    "library": "[행신] 행신종합자료실",
    "reserve_max": 2,
-   "reserved": 2,
+   "reserved": 1,
    "status": "대출불가 (대출중)",
    "title": "한국사 이상현상 연구원 : 최인서 소설"
   },
