@@ -178,12 +178,12 @@
   },
   "1125024648": {
    "available": false,
-   "can_reserve": false,
+   "can_reserve": true,
    "due": "",
    "id": "1125024648",
    "library": "[관산] 관산작은자료실",
    "reserve_max": 2,
-   "reserved": 2,
+   "reserved": 1,
    "status": "대출불가 (대출중)",
    "title": "한국사 이상현상 연구원 : 최인서 소설"
   },
@@ -245,7 +245,7 @@
   "1125388722": {
    "available": false,
    "can_reserve": false,
-   "due": "2027.01.08",
+   "due": "",
    "id": "1125388722",
    "library": "[화전] 화전작은자료실",
    "reserve_max": 2,
